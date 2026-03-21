@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ff4500">
 <style>
 :root {
   --bg: #0a0804;
@@ -1360,6 +1362,7 @@ input[type="time"]::-webkit-calendar-picker-indicator { filter: invert(0.35) sep
 </div>
 
 <script type="module">
+
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
 import { getFirestore, collection, addDoc, onSnapshot, doc, updateDoc, deleteDoc, setDoc, getDocs, getDoc }
   from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
@@ -1882,6 +1885,17 @@ setInterval(()=>{
   tasks.forEach(t=>{const s=status(t);c[s==='done'?'done':s]++;});
   updateFault(c);
 },200);
+</script>
+
+<!-- SERVICE WORKER REGISTRATION -->
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').then(registration => {
+      console.log('Service Worker registered successfully:', registration);
+    }).catch(error => {
+      console.log('Service Worker registration failed:', error);
+    });
+  }
 </script>
 
 </body>
