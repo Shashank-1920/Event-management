@@ -1,6 +1,6 @@
 {
-  "name": "Event Ops",
-  "short_name": "EventOps",
+  "name": "SHADE Events",
+  "short_name": "SE",
   "description": "Event management and task tracker",
   "start_url": "/Event-management/index.html",
  "scope": "/Event-management/"
