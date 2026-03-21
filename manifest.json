@@ -2,7 +2,8 @@
   "name": "Event Ops",
   "short_name": "EventOps",
   "description": "Event management and task tracker",
-  "start_url": "/index.html",
+  "start_url": "/Event-management/index.html",
+ "scope": "/Event-management/"
   "display": "standalone",
   "orientation": "any",
   "background_color": "#0a0804",
