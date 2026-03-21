@@ -3,7 +3,7 @@
   "short_name": "SE",
   "description": "Event management and task tracker",
   "start_url": "/Event-management/index.html",
- "scope": "/Event-management/"
+ "scope": "/Event-management/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#0a0804",
